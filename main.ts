@@ -24,3 +24,6 @@ if (written !== ENTRY) {
 }
 
 console.log(`Wrote ${ENTRY.length} characters to /output/entry.txt`);
+// Note: `wc -c` on /output/entry.txt reports 813 bytes, not 811 — the gate
+// counts characters (ENTRY.length), and the single em dash "—" in ENTRY
+// is 3 bytes in UTF-8, so 811 chars = 813 bytes on disk.
